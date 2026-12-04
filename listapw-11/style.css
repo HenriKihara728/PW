@@ -1,0 +1,39 @@
+@font-face {
+    font-family: "Bebas Kai";
+    src: url("fonts/BebasKai.otf");
+}
+
+body {
+    background-color: #f0f0f0;
+    font-family: "Bebas Kai", sans-serif;
+}
+
+.card {
+    max-width: 600px;
+    margin: auto;
+}
+
+button {
+    font-family: "Bebas Kai", sans-serif;
+    font-size: 18px;
+}
+
+.riscar {
+    text-decoration: line-through;
+    color: red;
+}
+
+.btn-fechar {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 4px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.tarefa-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
