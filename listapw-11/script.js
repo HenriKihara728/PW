@@ -4,8 +4,10 @@ const botaoLimpar = document.getElementById("limpar");
 const lista = document.getElementById("lista");
 const contador = document.getElementById("contador");
 
+let totalTarefas = 0;
+
 function atualizarContador() {
-    contador.textContent = lista.children.length;
+    contador.textContent = totalTarefas;
 }
 
 function riscarTarefa(textoItem) {
@@ -14,6 +16,7 @@ function riscarTarefa(textoItem) {
 
 function excluirTarefa(item) {
     item.remove();
+    totalTarefas--;
     atualizarContador();
 }
 
@@ -48,6 +51,7 @@ function enviarTarefa() {
         item.appendChild(botaoFechar);
         lista.appendChild(item);
 
+        totalTarefas++;
         campoTarefa.value = "";
         atualizarContador();
     }
@@ -55,6 +59,7 @@ function enviarTarefa() {
 
 function limparTudo() {
     lista.innerHTML = "";
+    totalTarefas = 0;
     atualizarContador();
 }
 
